@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "Dev-A",
+  "variableOverrides": [
+    {
+      "name": "environment_name",
+      "value": "Dev-A"
+    },
+    {
+      "name": "sample_row_count",
+      "value": 3
+    }
+  ]
+}

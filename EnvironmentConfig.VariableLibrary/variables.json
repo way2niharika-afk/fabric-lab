@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "environment_name",
+      "note": "Select the workspace's value set before running. Never store secrets here.",
+      "type": "String",
+      "value": "Unconfigured"
+    },
+    {
+      "name": "sample_row_count",
+      "note": "Number of synthetic in-memory orders, from 1 to 100.",
+      "type": "Integer",
+      "value": 0
+    },
+    {
+      "name": "release_label",
+      "type": "String",
+      "value": "environment-demo-1.0"
+    }
+  ]
+}

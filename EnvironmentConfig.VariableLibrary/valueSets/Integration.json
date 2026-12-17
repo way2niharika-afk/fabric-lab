@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "Integration",
+  "variableOverrides": [
+    {
+      "name": "environment_name",
+      "value": "Integration"
+    },
+    {
+      "name": "sample_row_count",
+      "value": 10
+    }
+  ]
+}

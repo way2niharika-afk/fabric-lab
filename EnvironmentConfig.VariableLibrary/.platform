@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "VariableLibrary",
+    "displayName": "EnvironmentConfig",
+    "description": "Non-secret synthetic demo settings with one active value set per workspace."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ba7b9488-f7f0-4050-a5e5-9d66b061e0cc"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "RunEnvironmentDemo",
+    "description": "Run EnvironmentDemo using its workspace-local Variable Library. No schedules or writes."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e0c2ac66-3a02-40b6-b048-5267e1e947db"
+  }
+}
